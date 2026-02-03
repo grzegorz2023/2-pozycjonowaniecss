@@ -1,0 +1,20 @@
+#main {
+    width: 400px;
+    height: 400px;
+    border: 8px solid #666360;
+    background-color: #a6a9b6;
+    position: relative;
+}
+.in {
+    width: 200px;
+    height: 200px;
+}
+#orange {
+    background-color: #ff912e;
+}
+#light {
+    position: absolute;
+    top: 0;
+    left: 200px;
+    background-color: #e4e4e4;
+}
